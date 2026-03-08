@@ -31,6 +31,12 @@ To maintain high quality in our work, we decided to use some well-defined conven
 3. [Branch naming](https://www.geeksforgeeks.org/git/how-to-naming-conventions-for-git-branches/)
 4. Unit testing - CI/CD Pipeline with GitHub Actions
 
+## GitHub repo rules
+
+- main contains code that is working and was tested
+- No direct commits to the main branch
+- Pull requests to the main branch must be accepted by a reviewer
+
 ## Third-party Libraries
 
 - GLFW – window and input
