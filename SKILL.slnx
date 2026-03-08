@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SKILL/SKILL.vcxproj" />
+  <Project Path="SKILL/SKILL.vcxproj" Id="f3b70cda-276a-4fe7-b592-edd8eb3e642c" />
 </Solution>
